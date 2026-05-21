@@ -1,4 +1,6 @@
-streamlit
+fastapi
+uvicorn[standard]
+python-multipart
 google-generativeai
 Pillow
 python-dotenv
